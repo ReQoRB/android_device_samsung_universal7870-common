@@ -163,3 +163,10 @@
 /sys/devices/13930000.spi/spi_master/spi2/spi2.0/iio:device*    buffer/enable       0660    system    system
 /sys/devices/13930000.spi/spi_master/spi2/spi2.0/iio:device*    buffer/length       0660    system    system
 /sys/bus/iio/devices/iio:device*    0664   system     radio
+# Camera & JPEG hardware nodes
+/dev/video*               0660   cameraserver   camera
+/dev/media*               0660   cameraserver   camera
+/dev/v4l-subdev*          0660   cameraserver   camera
+/dev/m2m1shot*            0660   cameraserver   camera
+/dev/fimg2d               0666   system         graphics
+/dev/ion                  0666   system         graphics
