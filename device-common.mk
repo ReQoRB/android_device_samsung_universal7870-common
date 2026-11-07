@@ -288,3 +288,9 @@ $(shell cp -r device/samsung/universal7870-common/configs/clang/ld prebuilts/cla
 
 # call the proprietary setup
 $(call inherit-product, vendor/samsung/universal7870-common/universal7870-common-vendor.mk)
+
+# RIL & Baseband init scripts
+PRODUCT_COPY_FILES += \
+    device/samsung/universal7870-common/rootdir/etc/init.baseband.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.baseband.rc \
+    device/samsung/universal7870-common/rootdir/etc/init.vendor.rilchip.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.vendor.rilchip.rc \
+    device/samsung/universal7870-common/rootdir/etc/init.vendor.rilcommon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.vendor.rilcommon.rc
