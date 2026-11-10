@@ -22,6 +22,8 @@ on post-fs
     setrlimit 8 67108864 67108864
 
 on post-fs-data
+    mkdir /data/vendor/gps 0771 gps system
+    mkdir /data/system/gps 0771 gps system
 # OLAF setup cgroup freezer
     mkdir /dev/freezer
     mount cgroup none /dev/freezer freezer

@@ -163,7 +163,7 @@ PRODUCT_PACKAGES += \
 
 # LiveDisplay
 PRODUCT_PACKAGES += \
-    vendor.lineage.livedisplay@2.0-service.samsung-exynos
+    # vendor.lineage.livedisplay@2.0-service.samsung-exynos
 
 # IPv6
 PRODUCT_PACKAGES += \
@@ -294,3 +294,11 @@ PRODUCT_COPY_FILES += \
     device/samsung/universal7870-common/rootdir/etc/init.baseband.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.baseband.rc \
     device/samsung/universal7870-common/rootdir/etc/init.vendor.rilchip.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.vendor.rilchip.rc \
     device/samsung/universal7870-common/rootdir/etc/init.vendor.rilcommon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.vendor.rilcommon.rc
+
+# Kamera Donanım Kütüphaneleri (Exynos 7870)
+PRODUCT_COPY_FILES += device/samsung/universal7870-common/prebuilts/libhwjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwjpeg.so
+PRODUCT_COPY_FILES += device/samsung/universal7870-common/prebuilts/libcamera_metadata_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcamera_metadata_helper.so
+
+# APN configuration fallback
+PRODUCT_COPY_FILES += \
+    device/sample/etc/apns-full-conf.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/apns-conf.xml
