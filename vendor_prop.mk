@@ -51,11 +51,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.location.osnlp.package=com.google.android.gms \
     ro.location.osnlp.region.package=""
 
-# Nfc
-PRODUCT_PROPERTY_OVERRIDES += \
-    ro.nfc.port=I2C \
-    ro.nfc.sec_hal=true
-
 # Radio
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.radio.sib16_support=0 \
@@ -84,3 +79,4 @@ PRODUCT_PROPERTY_OVERRIDES += \
     wifi.interface=wlan0 \
     wifi.direct.interface=p2p-dev-wlan0 \
     net.tethering.noprovisioning=true
+telephony.lteOnGsmDevice=1

@@ -179,10 +179,7 @@ PRODUCT_VENDOR_MOVE_ENABLED := true
 BOARD_VNDK_VERSION := current
 
 # Shim
-TARGET_LD_SHIM_LIBS += \
-    /system/bin/mediaserver|/system/lib/libstagefright_shim.so \
-    /vendor/lib64/libsec-ril.so|/vendor/lib64/libcutils_shim.so \
-    /vendor/lib64/libsec-ril-dsds.so|/vendor/lib64/libcutils_shim.so
+# libsec-ril*.so already have DT_NEEDED libcutils_shim.so
 
 # Wifi
 BOARD_HAVE_SAMSUNG_WIFI := true

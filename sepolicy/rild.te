@@ -64,3 +64,8 @@ get_prop(rild, exported_radio_prop)
 
 # vendor.cbd.
 # set_prop(rild, vendor_cbd_prop)
+
+# Shannon modem IPC communication
+allow rild mif_device:chr_file rw_file_perms;
+set_prop(rild, cpboot-daemon_prop)
+allow rild emmcblk_device:blk_file r_file_perms;

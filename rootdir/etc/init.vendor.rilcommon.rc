@@ -23,3 +23,6 @@ on post-fs-data
     mkdir /data/dalvik-cache 0771 root root
     mkdir /data/dalvik-cache/arm 0771 root root
     mkdir /data/dalvik-cache/arm64 0771 root root
+
+on property:ril.RildInit=1,1
+    restart vendor.audio-hal

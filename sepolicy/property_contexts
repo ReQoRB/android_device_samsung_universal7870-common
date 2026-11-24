@@ -20,3 +20,5 @@ persist.ril.interfaceconf.failed u:object_r:radio_prop:s0
 
 # sswap
 persist.sys.swapoff     u:object_r:sswap_prop:s0
+vendor.cbd.            u:object_r:cpboot-daemon_prop:s0
+vendor.sys.mobicoredaemon.enable u:object_r:tee_prop:s0

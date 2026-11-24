@@ -43,6 +43,7 @@ on post-fs-data
 # Log data folder
     mkdir /data/vendor 0771 root system
     mkdir /data/vendor/log 0771 root system
+    mkdir /data/vendor/biometrics 0770 system system
 
 #SystemFramework
     chown system system /data/cache/backup

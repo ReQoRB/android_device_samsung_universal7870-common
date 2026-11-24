@@ -20,3 +20,9 @@ allow kernel wifi_data_file:file rw_file_perms;
 allow kernel tmpfs:dir search;
 
 allow kernel self:capability sys_module;
+
+# Input sysfs access
+allow kernel sysfs_input:dir search;
+allow kernel sysfs_input:file { read open };
+allow kernel vendor_file:dir r_dir_perms;
+allow kernel vendor_file:file r_file_perms;

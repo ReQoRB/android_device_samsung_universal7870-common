@@ -1,0 +1,7 @@
+# Allow Audio HAL to connect to RILD multiclient socket for in-call audio routing
+allow hal_audio_default rild:unix_stream_socket connectto;
+allow hal_audio_default efs_file:dir search;
+r_dir_file(hal_audio_default, imei_efs_file)
+allow hal_audio_default sec_efs_file:dir rw_dir_perms;
+allow hal_audio_default sec_efs_file:file create_file_perms;
+set_prop(hal_audio_default, audio_prop)

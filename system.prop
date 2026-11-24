@@ -7,3 +7,21 @@ debug.sf.disable_backpressure=1
 debug.sf.latch_unsignaled=1
 persist.camera.zsl.disable=1
 persist.vendor.camera.zsl.disable=1
+persist.sys.usb.config=adb
+ro.adb.secure=0
+ro.debuggable=1
+# Exynos 7870 Kamera Fotoğraf Kaydetme Fixi
+persist.camera.zsl.disabled=1
+camera.disable_zsl_mode=1
+persist.vendor.camera.uniplugin=0
+
+# Kamera AE Kilidi ve Kararlılık Ayarı
+
+# Kamera Pozlama Kilidi Gecikmesini Kapat
+vendor.camera.fasten_ae=0
+
+# SurfaceFlinger & HWC2On1Adapter SolidColor Fix
+ro.surface_flinger.use_color_management=false
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.has_HDR_display=false
+debug.sf.disable_backpressure=1

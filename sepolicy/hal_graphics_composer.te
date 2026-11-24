@@ -5,3 +5,5 @@ allow hal_graphics_composer_default sysfs_graphics:file rw_file_perms;
 # uevent socket
 allow hal_graphics_composer_default self:netlink_kobject_uevent_socket create_socket_perms_no_ioctl;
 
+vndbinder_use(hal_graphics_composer_default)
+allow hal_graphics_composer_default secmem_device:chr_file rw_file_perms;

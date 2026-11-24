@@ -72,6 +72,7 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.effect@5.0-impl \
     android.hardware.soundtrigger@2.3-impl \
     audio.a2dp.default \
+    audio.bluetooth.default \
     audio.usb.default \
     audio.primary.universal7870_32 \
     audio.r_submix.default \
