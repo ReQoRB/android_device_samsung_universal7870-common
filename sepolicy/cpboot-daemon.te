@@ -54,3 +54,5 @@ allow cpboot-daemon sysfs:file r_file_perms;
 allow cpboot-daemon log_vendor_data_file:dir search;
 allow cpboot-daemon log_cbd_vendor_data_file:dir create_dir_perms;
 allow cpboot-daemon log_cbd_vendor_data_file:file create_file_perms;
+# /mnt/vendor/efs access for modem boot
+allow cpboot-daemon mnt_vendor_file:dir { getattr search };

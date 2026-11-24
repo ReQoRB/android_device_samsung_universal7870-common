@@ -5,3 +5,5 @@ r_dir_file(hal_audio_default, imei_efs_file)
 allow hal_audio_default sec_efs_file:dir rw_dir_perms;
 allow hal_audio_default sec_efs_file:file create_file_perms;
 set_prop(hal_audio_default, audio_prop)
+# system_suspend wakelock binder
+binder_call(hal_audio_default, system_suspend_server)

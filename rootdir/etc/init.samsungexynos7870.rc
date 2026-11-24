@@ -46,10 +46,6 @@ on post-fs-data
     mkdir /data/vendor/biometrics 0770 system system
 
 #SystemFramework
-    chown system system /data/cache/backup
-    chmod 0711 /data/cache/backup
-    chown system system /data/cache/backup_stage
-    chmod 0711 /data/cache/backup_stage
 
     setprop vold.post_fs_data_done 1
 
@@ -874,7 +870,7 @@ on fs
     write /sys/class/sec/sec_key/wakeup_keys 116,172
 
 # Permissions Camera
-    mkdir /data/camera 0770 cameraserver system
+    mkdir /data/camera 0770 cameraserver system encryption=Require
     chown cameraserver cameraserver /sys/kernel/mm/vmscan/mem_boost_mode
     chown system radio /sys/class/camera/rear/rear_camfw
     chown system radio /sys/class/camera/rear/rear_camfw_full

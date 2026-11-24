@@ -1,4 +1,4 @@
-on early-init
+on fs
     mkdir /mnt/vendor/cpefs 0771 radio system
 
 on init
