@@ -153,3 +153,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # v23_perf: Zygote USAP pool for faster cold app launch
 PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.usap_pool_enabled=true
+
+# v25_perf: Fixed 60Hz panel optimizations
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.surface_flinger.enable_frame_rate_override=false \
+    ro.surface_flinger.use_content_detection_for_refresh_rate=false

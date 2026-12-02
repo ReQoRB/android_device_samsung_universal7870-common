@@ -175,7 +175,7 @@
             "PowerHint": "INTERACTION",
             "Node": "CPU0MinFreq",
             "Duration": 0,
-            "Value": "1014000"
+            "Value": "1248000"
         },
         {
             "PowerHint": "INTERACTION",
@@ -199,19 +199,19 @@
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "CPU0MinFreq",
             "Duration": 0,
-            "Value": "1248000"
+            "Value": "1482000"
         },
         {
             "PowerHint": "PROFILE_HIGH_PERFORMANCE",
             "Node": "CPU0MinFreq",
             "Duration": 0,
-            "Value": "1248000"
+            "Value": "1482000"
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "CPU4MinFreq",
             "Duration": 0,
-            "Value": "1014000"
+            "Value": "1248000"
         },
         {
             "PowerHint": "INTERACTION",
@@ -235,13 +235,13 @@
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "CPU4MinFreq",
             "Duration": 0,
-            "Value": "1248000"
+            "Value": "1482000"
         },
         {
             "PowerHint": "PROFILE_HIGH_PERFORMANCE",
             "Node": "CPU4MinFreq",
             "Duration": 0,
-            "Value": "1248000"
+            "Value": "1482000"
         }
     ]
 }
