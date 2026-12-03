@@ -25,9 +25,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.dex2oat-filter=speed \
     dalvik.vm.image-dex2oat-filter=speed \
-    ro.sys.fw.dex2oat_thread_count=8 \
-    dalvik.vm.boot-dex2oat-threads=8 \
-    dalvik.vm.dex2oat-threads=8 \
+    ro.sys.fw.dex2oat_thread_count=4 \
+    dalvik.vm.boot-dex2oat-threads=6 \
+    dalvik.vm.dex2oat-threads=4 \
+    dalvik.vm.bg-dexopt-threads=2 \
     dalvik.vm.heapstartsize=8m \
     dalvik.vm.heapgrowthlimit=192m \
     dalvik.vm.heapsize=512m \
@@ -53,7 +54,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # HWUI
 PRODUCT_PROPERTY_OVERRIDES += \
     debug.hwui.skia_atrace_enabled=false \
-    debug.hwui.use_buffer_age=false
+    debug.hwui.use_buffer_age=true
 
 # SurfaceFlinger
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -152,9 +153,23 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # v23_perf: Zygote USAP pool for faster cold app launch
 PRODUCT_PROPERTY_OVERRIDES += \
-    dalvik.vm.usap_pool_enabled=true
+    dalvik.vm.usap_pool_enabled=false
 
 # v25_perf: Fixed 60Hz panel optimizations
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.surface_flinger.enable_frame_rate_override=false \
     ro.surface_flinger.use_content_detection_for_refresh_rate=false
+
+# v26_perf: SurfaceFlinger layer caching, sRGB fast-path, LMKD & HWUI caches (3GB RAM)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.surface_flinger.has_wide_color_display=false \
+    ro.surface_flinger.enable_layer_caching=true \
+    ro.lmk.swap_free_low_percentage=20 \
+    ro.lmk.thrashing_limit=30 \
+    ro.lmk.thrashing_limit_decay=10 \
+    ro.hwui.texture_cache_size=48 \
+    ro.hwui.layer_cache_size=32 \
+    ro.hwui.path_cache_size=16 \
+    ro.hwui.r_buffer_cache_size=4 \
+    ro.hwui.drop_shadow_cache_size=4 \
+    sys.sysctl.extra_free_kbytes=32768

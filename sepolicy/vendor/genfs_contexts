@@ -111,4 +111,6 @@ genfscon sysfs /devices/13890000.i2c/i2c-10/10-0020/input/input1/enabled u:objec
 # v22_perf
 genfscon sysfs /devices/11400000.mali/highspeed_load u:object_r:sysfs_graphics:s0
 genfscon sysfs /devices/11400000.mali/highspeed_clock u:object_r:sysfs_graphics:s0
+genfscon sysfs /devices/11400000.mali/js_ctx_scheduling_mode u:object_r:sysfs_graphics:s0
+genfscon sysfs /devices/11400000.mali/polling_speed u:object_r:sysfs_graphics:s0
 genfscon sysfs /power/cpuhotplug/enabled u:object_r:sysfs_devices_system_cpu:s0
