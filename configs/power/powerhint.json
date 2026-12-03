@@ -7,8 +7,8 @@
                 "1",
                 "0"
             ],
-            "ResetOnInit": true,
-            "DefaultIndex": 0
+            "ResetOnInit": false,
+            "DefaultIndex": 1
         },
         {
             "Name": "DoubleTapToWakeEnable",
